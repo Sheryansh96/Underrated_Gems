@@ -1,0 +1,8 @@
+spotipy
+pandas
+numpy
+scikit-learn
+python-dotenv
+sqlalchemy
+scikit-learn
+joblib
